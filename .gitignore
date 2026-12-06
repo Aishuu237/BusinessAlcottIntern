@@ -1,0 +1,31 @@
+# Environment and Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Logs and Generated Outputs
+logs/*.csv
+!logs/.gitkeep
+output/reports/*.pdf
+output/reports/*.png
+output/*.db
+output/*.db-wal
+output/*.db-shm
+output/cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

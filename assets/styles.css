@@ -1,0 +1,194 @@
+/* Enterprise Analytics Dashboard Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.stApp {
+    background-color: #F4F7FA;
+    color: #0F2942;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0F2942 0%, #163756 100%);
+    color: #FFFFFF;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] .stRadio label,
+section[data-testid="stSidebar"] .stSelectbox label,
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] .stSelectbox div[data-baseweb="select"] * {
+    color: #0F2942 !important;
+}
+
+section[data-testid="stSidebar"] button {
+    background-color: #1E5B94;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+/* Header Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #0F2942 0%, #1E5B94 65%, #0D9488 100%);
+    padding: 1.5rem 2rem;
+    border-radius: 14px;
+    color: #FFFFFF;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 24px rgba(15, 41, 66, 0.14);
+}
+
+.hero-banner h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: -0.02em;
+}
+
+.hero-banner p {
+    margin: 0.35rem 0 0 0;
+    font-size: 0.98rem;
+    color: #CBD5E1;
+}
+
+/* KPI Metric Cards */
+.kpi-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid #1E5B94;
+    box-shadow: 0 2px 10px rgba(15, 41, 66, 0.05);
+    margin-bottom: 0.85rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 41, 66, 0.09);
+}
+
+.kpi-card.teal {
+    border-top-color: #0D9488;
+}
+
+.kpi-card.navy {
+    border-top-color: #0F2942;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    margin-bottom: 0.35rem;
+}
+
+.kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0F2942;
+    line-height: 1.2;
+}
+
+.kpi-delta {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 0.35rem;
+}
+
+.kpi-delta.up {
+    color: #0D9488;
+}
+
+.kpi-delta.down {
+    color: #E11D48;
+}
+
+.kpi-delta.neutral {
+    color: #64748B;
+}
+
+/* Content Cards & Report Pages */
+.section-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 1.4rem 1.6rem;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04);
+    margin-bottom: 1.2rem;
+}
+
+.report-page-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 2rem 2.2rem;
+    border: 1px solid #CBD5E1;
+    border-left: 6px solid #0F2942;
+    box-shadow: 0 4px 16px rgba(15, 41, 66, 0.06);
+    margin-bottom: 1.5rem;
+}
+
+.page-badge {
+    display: inline-block;
+    background: #E0F2FE;
+    color: #0F2942;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background-color: #0D9488;
+    color: #FFFFFF !important;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-openai {
+    background-color: #CCFBF1;
+    color: #0F766E;
+}
+
+.status-fallback {
+    background-color: #FEF3C7;
+    color: #B45309;
+}
+
+.simulated-banner {
+    background-color: #EFF6FF;
+    border-left: 4px solid #1E5B94;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    color: #1E3A8A;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
